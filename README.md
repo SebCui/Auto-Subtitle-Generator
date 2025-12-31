@@ -18,7 +18,8 @@ This is a Python tool based on the OpenAI Whisper model. It can automatically re
 需要安装 FFmpeg 和 Whisper 库。
 FFmpeg and the Whisper library must be installed.
 
+<img width="1134" height="196" alt="a326ede6-ad75-4666-9833-7720533b13e7" src="https://github.com/user-attachments/assets/9959a85b-16e6-4a5f-82ac-67955af253ee" />
+
+
 ```bash
 pip install -r requirements.txt
-
-<img width="1134" height="196" alt="a326ede6-ad75-4666-9833-7720533b13e7" src="https://github.com/user-attachments/assets/dbfa063b-8122-4c32-b449-331922bf8255" />
