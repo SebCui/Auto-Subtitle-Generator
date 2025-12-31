@@ -20,3 +20,5 @@ FFmpeg and the Whisper library must be installed.
 
 ```bash
 pip install -r requirements.txt
+
+<img width="1134" height="196" alt="a326ede6-ad75-4666-9833-7720533b13e7" src="https://github.com/user-attachments/assets/dbfa063b-8122-4c32-b449-331922bf8255" />
